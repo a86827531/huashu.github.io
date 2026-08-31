@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liangte Steel - 外贸销售邮件模板与SOP标准手册</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-card: #ffffff;
+  --bg-body: #f8fafc;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --text-white: #f8fafc;
+  --accent-blue: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-light: #eff6ff;
+  --border-color: #e2e8f0;
+  --code-bg: #0f172a;
+  --code-text: #e2e8f0;
+  --sidebar-width: 280px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  width: var(--sidebar-width);
+  background-color: var(--bg-primary);
+  color: var(--text-white);
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #334155;
+  flex-shrink: 0;
+}
+
+.sidebar-header {
+  padding: 24px 20px 16px;
+  border-bottom: 1px solid #334155;
+}
+
+.sidebar-header h1 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #f1f5f9;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sidebar-header p {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-top: 4px;
+}
+
+.search-box {
+  padding: 12px 20px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 8px 12px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 0.85rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-input:focus {
+  border-color: var(--accent-blue);
+}
+
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 0;
+}
+
+.nav-group-title {
+  padding: 12px 20px 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+}
+
+.nav-item {
+  display: block;
+  padding: 8px 20px;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.85rem;
+  border-left: 3px solid transparent;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  background-color: #1e293b;
+  color: #fff;
+}
+
+.nav-item.active {
+  background-color: #1e293b;
+  color: #60a5fa;
+  border-left-color: #60a5fa;
+  font-weight: 500;
+}
+
+/* Main Content Area */
+.main-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.top-bar {
+  height: 60px;
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+}
+
+.top-bar-title {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+.quick-stats {
+  display: flex;
+  gap: 16px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.quick-stats span strong {
+  color: var(--accent-blue);
+}
+
+.content-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 32px;
+  scroll-behavior: smooth;
+}
+
+.content-body {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Typography & Content Layout */
+h1.doc-title {
+  font-size: 1.8rem;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.doc-subtitle {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+h2.section-header {
+  font-size: 1.35rem;
+  color: #0f172a;
+  margin: 40px 0 20px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--accent-blue);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h3.sub-header {
+  font-size: 1.1rem;
+  color: #1e293b;
+  margin: 24px 0 12px;
+}
+
+p {
+  line-height: 1.6;
+  color: #334155;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+/* Card Styling for Templates */
+.template-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 28px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.template-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.template-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.template-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+  background-color: #f8fafc;
+  padding: 14px 16px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 16px;
+  font-size: 0.85rem;
+}
+
+.meta-item strong {
+  color: #475569;
+}
+
+.subject-lines {
+  background-color: #eff6ff;
+  border-left: 4px solid var(--accent-blue);
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.88rem;
+}
+
+.subject-lines ul {
+  list-style: none;
+  margin-top: 6px;
+}
+
+.subject-lines li {
+  padding: 3px 0;
+  color: #1e40af;
+  font-weight: 500;
+}
+
+/* Email Code Box */
+.email-box {
+  background-color: var(--code-bg);
+  border-radius: 6px;
+  padding: 16px;
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.email-box pre {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.85rem;
+  color: var(--code-text);
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  line-height: 1.5;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: #334155;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.copy-btn:hover {
+  background-color: var(--accent-blue);
+}
+
+.cta-highlight {
+  background-color: #fef3c7;
+  border: 1px solid #f59e0b;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #92400e;
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+/* Custom Table Styling */
+.table-container {
+  overflow-x: auto;
+  margin: 20px 0;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  background-color: #ffffff;
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+  color: #334155;
+}
+
+tr:hover {
+  background-color: #f8fafc;
+}
+
+code {
+  font-family: 'Fira Code', monospace;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  border: 1px solid #e2e8f0;
+}
+
+/* Toast Notification */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: #10b981;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  font-size: 0.85rem;
+  font-weight: 500;
+  display: opacity;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@media (max-width: 768px) {
+  body { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; }
+  .main-wrapper { height: 100vh; }
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="sidebar-header">
+    <h1>🏭 Liangte Steel</h1>
+    <p>外贸销售邮件模板与SOP手册</p>
+  </div>
+  <div class="search-box">
+    <input type="text" id="searchInput" class="search-input" placeholder="搜索模板、产品或关键词...">
+  </div>
+  <nav class="sidebar-nav">
+    <div class="nav-group-title">概览与策略</div>
+    <a class="nav-item active" href="#sec-1">1. 公司对外定位与销售原则</a>
+    
+    <div class="nav-group-title">邮件模板库</div>
+    <a class="nav-item" href="#sec-2">2. 开发信 (Cold Email)</a>
+    <a class="nav-item" href="#sec-3">3. 询盘回复 (Inquiry Reply)</a>
+    <a class="nav-item" href="#sec-4">4. 邮件跟进 (Follow-up)</a>
+    <a class="nav-item" href="#sec-5">5. 价格谈判 (Price Negotiation)</a>
+    
+    <div class="nav-group-title">标准库与变量</div>
+    <a class="nav-item" href="#sec-6">6. 产品分类问题库</a>
+    <a class="nav-item" href="#sec-7">7. 行动呼吁 (CTA) 库</a>
+    <a class="nav-item" href="#sec-8">8. 邮件主题行 (Subject) 库</a>
+    <a class="nav-item" href="#sec-9">9. 个性化变量手册</a>
+    
+    <div class="nav-group-title">操作 SOP</div>
+    <a class="nav-item" href="#sec-10">10. 销售操作指导与SOP</a>
+  </nav>
+</div>
+
+<div class="main-wrapper">
+  <div class="top-bar">
+    <div class="top-bar-title">Wenzhou Liangte Steel Industry Co., Ltd.</div>
+    <div class="quick-stats">
+      <span>开发信: <strong>8 组</strong></span>
+      <span>询盘回复: <strong>8 组</strong></span>
+      <span>跟进策略: <strong>10 组</strong></span>
+      <span>价格谈判: <strong>5 组</strong></span>
+    </div>
+  </div>
+
+  <div class="content-container" id="contentContainer">
+    <div class="content-body">
+      
+      <!-- TITLE -->
+      <h1 class="doc-title">外贸销售邮件模板与SOP操作手册</h1>
+      <p class="doc-subtitle">专为 Liangte Steel 销售团队打造的标准沟通流程与精准触达工具包</p>
+
+      <!-- SECTION 1 -->
+      <section id="sec-1">
+        <h2 class="section-header">1. 公司对外定位与销售原则</h2>
+        
+        <h3 class="sub-header">1.1 对外定位</h3>
+        <p><strong>建议定位：</strong> Liangte Steel 是面向钢材进口商、库存商、分销商、制造商及项目采购方的钢材与工业管道产品供应商。销售沟通应以“匹配采购规格、减少询价摩擦、帮助买方完成技术与商务确认”为核心，而不是泛泛宣传公司实力。</p>
+        
+        <div class="email-box" style="background:#f1f5f9; border-left:4px solid var(--accent-blue);">
+          <pre style="color:#0f172a; font-family:sans-serif; font-size:0.95rem; white-spacing:normal;">
+<strong>推荐英文定位句：</strong>
+"Liangte Steel supplies steel and industrial piping products for distribution, fabrication and project requirements. Its catalog covers stainless steel plate, coil, bar and pipe; selected alloy and nickel-based pipe materials; and carbon/stainless steel flanges and butt-weld fittings."
+          </pre>
+        </div>
+        <p><small style="color:#64748b;">* 使用上句时，应根据实际询盘删去不相关的材料或产品，不要让客户误以为每个牌号都适用于所有产品。</small></p>
+
+        <h3 class="sub-header">1.2 目录确认的产品范围</h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>产品组</th>
+                <th>目录中明确出现的产品</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>不锈钢平材</strong></td>
+                <td>Stainless steel plate/sheet、stainless steel coil</td>
+              </tr>
+              <tr>
+                <td><strong>不锈钢棒型材</strong></td>
+                <td>Round bar、hexagonal bar、square bar、rolled flat bar、angle bar、channel bar、half rounds</td>
+              </tr>
+              <tr>
+                <td><strong>管材</strong></td>
+                <td>Stainless steel seamless pipe/tube、welded pipe/tube；目录企业简介另列 round、square、special-shaped、sanitary、precision-finished、capillary pipe/tube</td>
+              </tr>
+              <tr>
+                <td><strong>对焊管件</strong></td>
+                <td>Stainless steel and carbon steel butt-weld fittings；90° LR elbow、45° LR elbow、180° return、tee、reducing tee、concentric reducer、eccentric reducer、cap、lap-joint stub end</td>
+              </tr>
+              <tr>
+                <td><strong>法兰及相关件</strong></td>
+                <td>DIN/ANSI/ASME flange；RF、FF、weld neck、slip-on、plate、blind、socket-weld、orifice、threaded、lap-joint、spectacle flange/blind、orifice plate、blank；carbon steel and stainless steel flanges；tubesheet 及部分特殊法兰</td>
+              </tr>
+              <tr>
+                <td><strong>高压管件</strong></td>
+                <td>Elbow、tee、pipe nipple、plug、union、coupling、hex plug、outlet、NPT cap；尺寸范围 1/8"-2"（须逐单确认压力和材质）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="sub-header">1.5 销售沟通七大原则</h3>
+        <div style="background:#fff; border:1px solid #e2e8f0; border-radius:8px; padding:16px 20px;">
+          <ol style="margin-left:20px; line-height:1.8; font-size:0.92rem; color:#334155;">
+            <li>先复述客户需求，再给答案或提问。</li>
+            <li>将询盘分为：可直接报价、缺少关键规格、仅缺数量三类。</li>
+            <li>第一轮只问决定产品与价格的 2-4 个参数。</li>
+            <li>先回答客户刚提出的问题，再把流程推进到一个明确下一步。</li>
+            <li>每封邮件只设置一个主要 CTA，并尽量让客户一行即可回复。</li>
+            <li>每次跟进都增加新价值：简化参数、核对规格、对齐报价口径、提供条件式替代方案或明确项目时间点。</li>
+            <li>价格谈判比较同一技术和商务基础，不诉苦、不虚构利润、不贬低其他供应商。</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- SECTION 2 -->
+      <section id="sec-2">
+        <h2 class="section-header">2. 开发信模板库 (Cold Email Templates)</h2>
+
+        <!-- 2.1 -->
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">2.1 Template 1 - Short Scope Check / 简短直接型</div>
+          </div>
+          <div class="meta-grid">
+            <div class="meta-item"><strong>适用客户:</strong> 首次接触的 importer、distributor、procurement manager</div>
+            <div class="meta-item"><strong>回复理由:</strong> 用一个产品类别说明其当前采购范围</div>
+            <div class="meta-item"><strong>跟进时间:</strong> 3-4 个工作日</div>
+          </div>
+          <div class="subject-lines">
+            <strong>主题行参考：</strong>
+            <ul>
+              <li>1. Steel products within [COMPANY]'s sourcing scope?</li>
+              <li>2. A quick product-scope check for [COMPANY]</li>
+              <li>3. Plate, pipe or fittings - which is relevant?</li>
+            </ul>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+I am reaching out to see whether our steel range matches [COMPANY]'s current sourcing scope. Liangte Steel supplies stainless steel plate, coil and bar, seamless and welded pipe, plus carbon and stainless steel flanges and butt-weld fittings.
+
+I do not need an RFQ at this stage. Knowing the relevant product family is enough for me to send only the information that may be useful to you.
+
+Which is currently more relevant to your purchasing: plate, bar, pipe, flanges or fittings?
+
+Best regards,
+[OUR NAME]
+[OUR COMPANY]</pre>
+          </div>
+          <div class="cta-highlight">💡 核心 CTA: Which is currently more relevant to your purchasing: plate, bar, pipe, flanges or fittings?</div>
+        </div>
+
+        <!-- 2.2 -->
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">2.2 Template 2 - Website Product Match / 产品匹配型</div>
+          </div>
+          <div class="meta-grid">
+            <div class="meta-item"><strong>适用客户:</strong> 网站明确销售 steel、pipe、fittings 或 flanges 的客户</div>
+            <div class="meta-item"><strong>回复理由:</strong> 确认网站产品对应的常采购材质</div>
+            <div class="meta-item"><strong>跟进时间:</strong> 3 个工作日</div>
+          </div>
+          <div class="subject-lines">
+            <strong>主题行参考：</strong>
+            <ul>
+              <li>1. [PRODUCT] supply for [COMPANY]</li>
+              <li>2. A sourcing question about your [PRODUCT] range</li>
+              <li>3. [MATERIAL] [PRODUCT] for your current line-up</li>
+            </ul>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+I noticed that [COMPANY] lists [PRODUCT] on its website. That is why I thought our range might be relevant: Liangte Steel supplies [MATCHED PRODUCT RANGE], including catalog-listed stainless and carbon steel options where applicable.
+
+Rather than send a broad catalog, I can narrow the information to the materials and standards your team actually buys. This should make it easier to judge whether there is a sourcing fit.
+
+Which material or grade do you purchase most often for [PRODUCT]?
+
+Best regards,
+[OUR NAME]
+[OUR COMPANY]</pre>
+          </div>
+          <div class="cta-highlight">💡 核心 CTA: Which material or grade do you purchase most often for [PRODUCT]?</div>
+        </div>
+
+        <!-- 2.3 - 2.8 summarized cleanly -->
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">2.3 Template 3 - Mixed RFQ Problem Solver / 问题切入型</div>
+          </div>
+          <div class="meta-grid">
+            <div class="meta-item"><strong>适用客户:</strong> 向多家采购、组合复杂、常遇到规格不全的买方</div>
+            <div class="meta-item"><strong>回复理由:</strong> 获得一次免费 RFQ 完整性检查</div>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+Mixed steel RFQs often take longer because pipe, fittings and flanges are quoted by different suppliers, while one missing schedule, class or material holds up the comparison.
+
+Liangte Steel covers plate, bar, pipe, flanges and pipe fittings. If useful, I can review one current item list and mark which lines are ready to quote and which need a simple technical confirmation. No pricing commitment is required for that check.
+
+Would it help if I review one active RFQ for missing specifications?
+
+Best regards,
+[OUR NAME]
+[OUR COMPANY]</pre>
+          </div>
+        </div>
+
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">2.4 Template 4 - Stockist Replenishment / 分销商与库存商专用</div>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+For a distributor or stockist, the useful question is not whether a supplier has a long catalog, but whether the range fits recurring replenishment and mixed orders.
+
+Our catalog covers stainless steel plate, coil, bar and pipe, together with carbon and stainless steel flanges and butt-weld fittings. We can review a replenishment list as separate lines or as one combined quotation, subject to specification confirmation.
+
+Which product family or grade does [COMPANY] replenish most regularly?
+
+Best regards,
+[OUR NAME]
+[OUR COMPANY]</pre>
+          </div>
+        </div>
+
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">2.6 Template 6 - Pipe, Fittings & Flanges Package / 管件法兰组合开发</div>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+When pipe, butt-weld fittings and flanges belong to the same line, separate sourcing can create mismatches in material, schedule, pressure class, documentation and delivery timing.
+
+Liangte Steel can review these product groups together and prepare a combined quotation where the requested specifications fall within our supply range. Our catalog includes seamless and welded pipe, elbows, tees, reducers, caps, stub ends, flanges and high-pressure fittings.
+
+Do you normally source pipe, fittings and flanges as one package?
+
+Best regards,
+[OUR NAME]
+[OUR COMPANY]</pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3 -->
+      <section id="sec-3">
+        <h2 class="section-header">3. 询盘回复模板库 (Inquiry Reply Templates)</h2>
+        
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">3.1 Complete Inquiry - Quote Ready / 信息完整直接报价</div>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+Thank you for the detailed request. I understand you need [QUANTITY] of [GRADE] [PRODUCT], [STANDARD], [SIZE], for delivery to [DESTINATION].
+
+Our quotation is attached/prepared on the following basis:
+- Price: [PRICE]
+- Delivery term: [DELIVERY TERM] [PORT]
+- Lead time: [LEAD TIME]
+- Packing: [PACKING]
+- Testing/documents: [REQUIRED DOCUMENTS]
+
+The technical and commercial scope follows the information in your RFQ. Please confirm whether [DELIVERY TERM] [PORT] is the correct basis for your evaluation.
+
+Best regards,
+[OUR NAME]</pre>
+          </div>
+        </div>
+
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">3.2 "Please Send Price" / 客户只索要价格</div>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+I understand you would like a price for [PRODUCT]. To quote the correct item rather than give a misleading figure, I need only four details: [GRADE], [SIZE], [QUANTITY] and the delivery point or required Incoterm.
+
+You can reply in one line, for example:
+[GRADE] | [SIZE] | [QUANTITY] | [PORT]/[DELIVERY TERM]
+
+Once I have that line, I will prepare the quotation on the correct technical and delivery basis.
+
+Best regards,
+[OUR NAME]</pre>
+          </div>
+          <div class="cta-highlight">💡 核心格式引导: [GRADE] | [SIZE] | [QUANTITY] | [PORT]/[DELIVERY TERM]</div>
+        </div>
+
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">3.7 Multiple Products / 多产品询盘</div>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+I understand your request includes [PRODUCT LIST], with delivery to [DESTINATION]. We can review the items as one RFQ while keeping each product's specification and price separate.
+
+To avoid several rounds of questions, please place each line in a simple table with: product, grade, standard, size, quantity and any mandatory testing/document requirement. I will mark any missing field directly in the same list and then prepare the quotation line by line.
+
+Could you send the item list in that format?
+
+Best regards,
+[OUR NAME]</pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section id="sec-4">
+        <h2 class="section-header">4. 邮件跟进模板库 (Inquiry Follow-up Templates)</h2>
+        
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">4.C Quotation Sent - No Response / 报价已发，未回复</div>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+For quotation [QUOTE REFERENCE], I can revise the comparison basis if your buying quantity, delivery term or technical scope has changed. This is often more useful than changing the price without knowing which part no longer fits the purchase plan.
+
+If you identify the main gap, I will review that point first and keep the remaining lines unchanged.
+
+Which should I revisit first: technical scope, quantity or delivery basis?
+
+Best regards,
+[OUR NAME]</pre>
+          </div>
+        </div>
+
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">4.I Internal Discussion - Long Silence / 长期未回复（状态判定）</div>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+To keep our quotation work aligned with your internal review, a one-word status is enough. I can then maintain the current basis, pause the file or close it without sending unnecessary follow-ups.
+
+Please reply with one of the following:
+ACTIVE - still under review
+HOLD - timing not fixed
+CLOSED - no longer required
+
+Which status should I record for [QUOTE REFERENCE]?
+
+Best regards,
+[OUR NAME]</pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5 -->
+      <section id="sec-5">
+        <h2 class="section-header">5. 价格谈判模板 (Price Negotiation Templates)</h2>
+        
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">5.1 "Your Price Is Too High" / 客户说价格太高</div>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+Thank you for being direct. I understand that our price is above your current expectation.
+
+Before revising it, I would like to make sure we are comparing the same material/grade, standard, tolerance, testing and certificate scope, surface, packing, quantity and delivery term. Any one of these can change both the unit price and the total landed cost.
+
+Could you tell me which quoted line is above budget and the target level for that line? I will review the most relevant cost drivers first.
+
+Best regards,
+[OUR NAME]</pre>
+          </div>
+        </div>
+
+        <div class="template-card search-target">
+          <div class="template-header">
+            <div class="template-title">5.2 "Another Supplier Is Cheaper" / 其他供应商更便宜</div>
+          </div>
+          <div class="email-box">
+            <button class="copy-btn" onclick="copyText(this)">📋 复制模板</button>
+            <pre>Hi [FIRST NAME],
+
+I understand that another offer is lower. A lower price can be valid, but the comparison is useful only if the scope is the same.
+
+Could you confirm whether that offer uses the same [GRADE], [STANDARD], dimensions/tolerances, testing and certificate requirements, surface, packing, quantity and [DELIVERY TERM] to [PORT]? You do not need to share the supplier's name or confidential quotation.
+
+If the basis matches, I will recheck our commercial position. If it differs, I will show the exact scope difference so you can compare the landed and compliant cost.
+
+Best regards,
+[OUR NAME]</pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6 -->
+      <section id="sec-6">
+        <h2 class="section-header">6. 产品分类第一轮关键问题库</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>产品</th>
+                <th>第一轮最小信息</th>
+                <th>易回复英文问法</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Plate / Sheet</strong></td>
+                <td>Grade; thickness × width × length; quantity/weight</td>
+                <td><code>Could you reply with [GRADE] | thickness × width × length | total weight or pieces?</code></td>
+              </tr>
+              <tr>
+                <td><strong>Seamless/Welded Pipe</strong></td>
+                <td>Grade/standard; OD/NPS × WT/schedule × length; quantity</td>
+                <td><code>Could you send [GRADE]/[STANDARD] | OD/NPS × WT/SCH × length | quantity?</code></td>
+              </tr>
+              <tr>
+                <td><strong>90°/45°/180° Elbow</strong></td>
+                <td>Material/standard; size × schedule; degree/radius; quantity</td>
+                <td><code>Please confirm [MATERIAL]/[STANDARD] | size × schedule | degree/LR or SR | quantity.</code></td>
+              </tr>
+              <tr>
+                <td><strong>Flange</strong></td>
+                <td>Material/standard; type and face; size × class/PN; quantity</td>
+                <td><code>Please reply with [MATERIAL]/[STANDARD] | flange type/face | size × class/PN | quantity.</code></td>
+              </tr>
+              <tr>
+                <td><strong>High-pressure Fitting</strong></td>
+                <td>Material; type & size; pressure rating/end connection; quantity</td>
+                <td><code>Please confirm [MATERIAL] | type/size | pressure rating and end connection | quantity.</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 9 -->
+      <section id="sec-9">
+        <h2 class="section-header">9. 核心变量速查表</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>变量</th>
+                <th>填写指南</th>
+                <th>示例 / 注意</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>[FIRST NAME]</code></td>
+                <td>客户名字</td>
+                <td>签名或官网核实，不确定时不猜性别</td>
+              </tr>
+              <tr>
+                <td><code>[PRODUCT]</code></td>
+                <td>单一主产品</td>
+                <td>seamless pipe, weld neck flange</td>
+              </tr>
+              <tr>
+                <td><code>[SIZE]</code></td>
+                <td>与产品匹配的完整尺寸规格</td>
+                <td>Plate: t × W × L; Pipe: OD/NPS × WT/SCH × L</td>
+              </tr>
+              <tr>
+                <td><code>[QUANTITY]</code></td>
+                <td>件数、米数或重量，带单位</td>
+                <td>120 pcs, 8 MT, 600 m (切勿只写纯数字)</td>
+              </tr>
+              <tr>
+                <td><code>[DELIVERY TERM]</code></td>
+                <td>贸易条款及港口</td>
+                <td>FOB Shanghai, CIF Hamburg</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 10 -->
+      <section id="sec-10">
+        <h2 class="section-header">10. 销售发送前质量检查表 (Checklist)</h2>
+        <div style="background:#fff; border:1px solid #e2e8f0; border-radius:8px; padding:20px;">
+          <ul style="list-style:none; line-height:2;">
+            <td><input type="checkbox"> 1. <strong>回复理由：</strong> 这封邮件是否有明确的给客户的回复理由？</td><br>
+            <td><input type="checkbox"> 2. <strong>去中式表达：</strong> 是否删除了 Dear Sir/Madam、Hope this email finds you well 等废话？</td><br>
+            <td><input type="checkbox"> 3. <strong>问题精炼：</strong> 第一轮是否控制在 2-4 个最核心关键字段？</td><br>
+            <td><input type="checkbox"> 4. <strong>单一 CTA：</strong> 结尾是否只有一个 CTA，且支持客户一句话回复？</td><br>
+            <td><input type="checkbox"> 5. <strong>变量检查：</strong> 是否全文清理完毕所有的 `[` 和 `]` 占位符？</td><br>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">已成功复制邮件模板到剪贴板！</div>
+
+<script>
+// Search Filter Functionality
+const searchInput = document.getElementById('searchInput');
+const targets = document.querySelectorAll('.search-target');
+
+searchInput.addEventListener('input', function(e) {
+  const query = e.target.value.toLowerCase();
+  targets.forEach(card => {
+    const text = card.textContent.toLowerCase();
+    if (text.includes(query)) {
+      card.style.display = 'block';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+});
+
+// Copy to Clipboard
+function copyText(btn) {
+  const pre = btn.nextElementSibling;
+  const text = pre.innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    showToast();
+  });
+}
+
+function showToast() {
+  const toast = document.getElementById('toast');
+  toast.classList.add('show');
+  setTimeout(() => {
+    toast.classList.remove('show');
+  }, 2500);
+}
+
+// Active link highlighting
+const navItems = document.querySelectorAll('.nav-item');
+navItems.forEach(item => {
+  item.addEventListener('click', function() {
+    navItems.forEach(i => i.classList.remove('active'));
+    this.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
